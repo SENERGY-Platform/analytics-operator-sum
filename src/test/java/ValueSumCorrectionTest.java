@@ -59,7 +59,7 @@ public class ValueSumCorrectionTest {
 
     private static String correction(Object v, Object previous) {
         return "{\"device_id\":\"1\",\"service_id\":\"s\",\"value\":" + (v == null ? "null" : "{\"reading\":{\"value\":" + v + "}}")
-                + ",\"correction\":{" + (previous == null ? "" : "\"previous\":{\"reading\":{\"value\":" + previous + "}},") + "\"source\":\"test\"}}";
+                + ",\"correction\":{" + (previous == null ? "" : "\"previous\":{\"value\":{\"reading\":{\"value\":" + previous + "}}},") + "\"source\":\"test\"}}";
     }
 
     private final ValueSum op = new ValueSum();
